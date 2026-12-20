@@ -1,6 +1,6 @@
 # Aban Siddiqui | Web & Mobile Developer
 
-My portfolio includes recorded demos of Expense Tracker, V3 Labs and Nexa Solutions, along with a downloadable [one-page PDF](Aban_Siddiqui_Portfolio.pdf).
+My portfolio includes recorded demos of Expense Tracker, V3 Labs, Nexa Solutions, Ridgeline Coffee and Traceboard, along with a downloadable [one-page PDF](Aban_Siddiqui_Portfolio.pdf).
 
 ## Run locally
 
